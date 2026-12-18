@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 16 16" width="480" height="480" role="img" aria-labelledby="t d">
+  <title id="t">Cuadricula de construccion de logo 12 x 12</title>
+  <desc id="d">Cuadricula de 12 por 12 unidades con borde de espacio libre de 1.5u, lineas centrales, diagonales a 45 grados, circulos guia y banda de sobresalto de 0.5u. Adaptada de DevGio AgentKit (MIT).</desc>
+  <defs><pattern id="u" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1" fill="none" stroke="#CBD5E1" stroke-width="0.03"/></pattern></defs>
+  <rect x="-1.5" y="-1.5" width="15" height="15" fill="none" stroke="#F59E0B" stroke-width="0.05" stroke-dasharray="0.3 0.2"/>
+  <rect x="0" y="0" width="12" height="12" fill="url(#u)"/>
+  <rect x="0" y="0" width="12" height="12" fill="none" stroke="#0F172A" stroke-width="0.06"/>
+  <path d="M6 0V12M0 6H12" stroke="#2563EB" stroke-width="0.05"/>
+  <path d="M0 0L12 12M12 0L0 12" stroke="#94A3B8" stroke-width="0.04"/>
+  <circle cx="6" cy="6" r="6" fill="none" stroke="#94A3B8" stroke-width="0.04"/>
+  <circle cx="6" cy="6" r="3" fill="none" stroke="#94A3B8" stroke-width="0.04"/>
+  <rect x="0" y="-0.5" width="12" height="0.5" fill="#2563EB" fill-opacity="0.08"/>
+  <rect x="0" y="12" width="12" height="0.5" fill="#2563EB" fill-opacity="0.08"/>
+</svg>
